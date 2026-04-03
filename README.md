@@ -22,9 +22,9 @@ This project reformulates the problem using **quantum rate–distortion theory (
 
 * Derives a **tight lower bound on distortion**:
 
-  [
+ \[
   D^* \ge \frac{1}{2}\left(1 - \frac{I(A\rangle B)_t}{S_0}\right) - \frac{1}{S_0}
-  ]
+ \]
 
 * Introduces the **Quantum–Classical Recoverability Gap (QC-gap)**
 
@@ -52,8 +52,8 @@ The code produces publication-quality figures:
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/<your-username>/black-hole-rate-distortion.git
-cd black-hole-rate-distortion
+git clone https://github.com/bibinthomas123/hawking-recoverability-qrd.git
+cd hawking-recoverability-qrd
 pip install -r requirements.txt
 ```
 
@@ -62,7 +62,7 @@ pip install -r requirements.txt
 ## ▶️ Running the Simulation
 
 ```bash
-python main.py
+python blackhole information.py
 ```
 
 Outputs:
@@ -89,7 +89,7 @@ Outputs:
 ```
 .
 ├── blackhole information.py                  # Full simulation pipeline
-├── figures/                # Generated figures
+├── figures/                                  # Generated figures
 ├── requirements.txt
 ├── README.md
 ```
