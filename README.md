@@ -22,9 +22,9 @@ This project reformulates the problem using **quantum rate–distortion theory (
 
 * Derives a **tight lower bound on distortion**:
 
- \[
-  D^* \ge \frac{1}{2}\left(1 - \frac{I(A\rangle B)_t}{S_0}\right) - \frac{1}{S_0}
- \]
+ $$
+D^* \geq \frac{1}{2} \left( 1 - \frac{I(A\rangle B)_t}{S_0} \right) - \frac{1}{S_0}
+$$
 
 * Introduces the **Quantum–Classical Recoverability Gap (QC-gap)**
 
